@@ -3,6 +3,8 @@
 A data story on the global electricity transition, 2000–2025, with a close look at the **UAE** and **India**.
 Data: **Our World in Data** energy dataset (built from Ember and the Energy Institute Statistical Review), CC BY 4.0.
 
+> **Status:** data prep, findings and the story design are done. The Tableau workbook itself is being built from them; the images below are Python previews of each story point.
+
 ![World](docs/preview/1_world.png)
 
 ## Key findings
@@ -46,3 +48,6 @@ python preview.py   # optional previews
 
 ## Credits
 Our World in Data, energy dataset (github.com/owid/energy-data), CC BY 4.0. Electricity data from Ember (Yearly Electricity Data, 2026) and the Energy Institute Statistical Review of World Energy (2025).
+
+## License
+Code: MIT, see [LICENSE](LICENSE). Data keeps its original licence (see above).
